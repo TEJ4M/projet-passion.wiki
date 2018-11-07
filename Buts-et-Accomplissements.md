@@ -8,8 +8,10 @@
   * [x] Configurer un serveur de stockage avec FTP
 * Coder un jeu Pac-Man multijoueur
   * [x] Faire exécuter le code de base -ish
-  * [ ] Resoudre les problemes
+  * [ ] Resoudre les problèmes
   * [ ] Finir le code
+  * [ ] Jeu Alpha/Beta
+  * [ ] Jeu complet
 * Faire un contrôleur de style SNES pour le jeu
   * [ ] Faire un sketch de base du contôleur
   * [x] Configurer le Raspberry Pi
