@@ -2,15 +2,15 @@
 ### Une liste de nos buts à court-terme et à long-terme dans le projet passion
 
 * Configurer un réseau entre tous nos ordis:
-  * [x] Connecter les ordis à un switch **COMPLÉTÉ**
-  * "Daisy-Chain" des switch **COMPLÉTÉ**
-  * Connecter plusieurs switch à un routeur **COMPLÉTÉ**
-  * Configurer un DHCP **COMPLÉTÉ**
+  * Connecter les ordis à un switch [x] 
+  * "Daisy-Chain" des switch [x] 
+  * Connecter plusieurs switch à un routeur [x] 
+  * Configurer un DHCP [x] 
   * Configurer un serveur de stockage avec FTP
 * Coder un jeu Pac-Man multijoueur
   * Faire exécuter le code de base
 * Faire un contrôleur de style SNES pour le jeu
   * Faire un sketch de base du contôleur
-  * Configurer le Raspberry Pi
+  * Configurer le Raspberry Pi [x] 
   * Coder un script
    
