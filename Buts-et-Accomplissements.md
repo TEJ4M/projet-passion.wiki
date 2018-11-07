@@ -2,7 +2,7 @@
 ### Une liste de nos buts à court-terme et à long-terme dans le projet passion
 
 * Configurer un réseau entre tous nos ordis:
-  * Connecter les ordis à un switch *[x] 
+  * Connecter les ordis à un switch - [x] 
   * "Daisy-Chain" des switch [x] 
   * Connecter plusieurs switch à un routeur [x] 
   * Configurer un DHCP [x] 
