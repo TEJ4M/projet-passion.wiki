@@ -7,7 +7,7 @@
   * [x] Configurer un DHCP 
   * [x] Configurer un serveur de stockage avec FTP
 * Coder un jeu Pac-Man multijoueur
-  * [x] Faire exécuter le code de base
+  * [x] Faire exécuter le code de base -ish
   * [ ] Resoudre les problemes 
 * Faire un contrôleur de style SNES pour le jeu
   * [ ] Faire un sketch de base du contôleur
