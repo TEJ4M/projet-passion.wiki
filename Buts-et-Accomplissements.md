@@ -11,4 +11,6 @@
   * Faire exécuter le code de base
 * Faire un contrôleur de style SNES pour le jeu
   * Faire un sketch de base du contôleur
+  * Configurer le Raspberry Pi
+  * Coder un script
    
